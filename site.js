@@ -149,8 +149,8 @@ function introduceContent() {
   if (calm.matches || !('IntersectionObserver' in window)) return;
   const targets = document.querySelectorAll([
     '.about-copy', '.education', '.section-head', '.roles summary',
-    '.roles .description > p', '.roles .gallery figure', '.skills',
-    '.campus > h2', '.projects article', '.leadership article', '.contact-grid > div'
+    '.roles .description > p', '.roles .scorecard', '.roles .gallery figure', '.skills',
+    '.campus > h2', '.projects article', '.project-studies article', '.leadership article', '.contact-grid > div'
   ].join(','));
   const observer = new IntersectionObserver(entries => {
     const arriving = entries.filter(entry => entry.isIntersecting)
@@ -179,7 +179,7 @@ function introduceContent() {
         return;
       }
       if (calm.matches || body.getBoundingClientRect().top > window.innerHeight) return;
-      body.querySelectorAll('p,figure').forEach(child => {
+      body.querySelectorAll('p,figure,.scorecard').forEach(child => {
         observer.unobserve(child);
         child.classList.remove('reveal-in');
       });

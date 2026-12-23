@@ -79,11 +79,14 @@
           <p class="location"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></svg><span data-edit="Location">Ann Arbor, Michigan</span></p>
           <div>
             <h3 data-edit="Graduate school">University of Michigan</h3>
-            <p data-edit="Graduate program">Master of Health Informatics</p>
+            <p data-edit="Graduate program">Master of Health Informatics · Dec 2026</p>
+            <p class="study-note" data-edit="Graduate coursework">School of Information · Health information exchange, EHR interoperability, HL7 FHIR, and statistics</p>
+            <a class="study-link" href="#um">See my U-M projects <span aria-hidden="true">↓</span></a>
           </div>
           <div>
             <h3 data-edit="Undergraduate school">Michigan State University</h3>
-            <p data-edit="Undergraduate program">B.S. in Kinesiology</p>
+            <p data-edit="Undergraduate program">B.S. in Kinesiology · Dec 2024</p>
+            <p class="study-note" data-edit="Undergraduate studies">Elective concentration in public health and information science</p>
           </div>
         </div>
       </div>
@@ -97,7 +100,7 @@
           <button type="button" class="expand" hidden>Expand all</button>
         </div>
         <div class="roles">
-          <details open>
+          <details id="kavari" open>
             <summary>
               <span class="org-logo" aria-hidden="true"><img src="kavari.svg" alt="" loading="lazy" referrerpolicy="no-referrer"><span hidden>Kavari</span></span>
               <span class="date" data-edit="Kavari dates">Jan 2026 – Present</span>
@@ -105,22 +108,46 @@
               <span class="toggle" aria-hidden="true"></span>
             </summary>
             <div class="description">
-              <p data-edit="Kavari work">I work on Kavari Signals. I write and test the rules that determine which staffing recommendations a nurse manager sees. For example, if overtime keeps rising on one unit, the software can suggest a review of how that unit schedules shifts.</p>
-              <p data-edit="Kavari details">I’ve helped develop more than 100 recommendations and built a Tableau map of nurse strikes across the U.S.</p>
+              <p data-edit="Kavari work">I manage Kavari Signals, which helps nurse managers decide how to respond to staffing problems. I write and test the rules that match a unit’s staffing data to a recommendation. For example, when overtime keeps climbing, the system can suggest reviewing how the unit schedules shifts.</p>
+              <p data-edit="Kavari details">I drew on research and case studies to develop more than 100 recommendations for issues like turnover, staffing shortages, and reliance on agency nurses.</p>
+              <p data-edit="Kavari Tableau dashboard">I also built an interactive Tableau map so our leadership team could compare nurse strikes and other workforce disruptions across states.</p>
               <div class="gallery" data-photos="Kavari Health"><figure><button type="button" class="photo"><img src="kavari-forum.jpg" alt="Kavari Health group on stage at the New Enterprise Forum, Ann Arbor SPARK" loading="lazy"></button><figcaption>Kavari Health at the New Enterprise Forum</figcaption></figure>
 <figure><button type="button" class="photo"><img src="kavari-spark.jpg" alt="The team next to the Kavari Health presentation at Ann Arbor SPARK" loading="lazy"></button><figcaption>With the team at Ann Arbor SPARK</figcaption></figure></div>
             </div>
           </details>
-          <details open>
+          <details id="bcbsm" open>
             <summary>
               <span class="org-logo" aria-hidden="true"><img src="bcbsm.png" alt="" loading="lazy" referrerpolicy="no-referrer"><span hidden>BCBSM</span></span>
               <span class="date" data-edit="BCBSM dates">May 2026 – Aug 2026</span>
-              <span class="position"><strong data-edit="BCBSM organization">Blue Cross Blue Shield of Michigan</strong><span data-edit="BCBSM role">Healthcare Analyst Intern</span></span>
+              <span class="position"><strong data-edit="BCBSM organization">Blue Cross Blue Shield of Michigan</strong><span data-edit="BCBSM role">Healthcare Analyst Intern · Value Partnerships</span></span>
               <span class="toggle" aria-hidden="true"></span>
             </summary>
             <div class="description">
-              <p data-edit="BCBSM work">I used SQL, Access, and VBA to automate reporting for a $4.8 million physician incentive program. The reports used responses from Qualtrics surveys to calculate part of each organization’s score.</p>
-              <p data-edit="BCBSM details">I also worked with 33 physician organizations on quality measures, health information exchange, and value-based care.</p>
+              <p data-edit="BCBSM work">I built a Microsoft Access database for the Healthy Communities Scorecard, part of BCBSM’s $4.8 million Physician Group Incentive Program (PGIP). I wrote SQL queries to clean the data, then used macros and VBA to generate individual reports for 33 physician organizations.</p>
+              <p data-edit="BCBSM data quality">The same organization sometimes appeared under different names in Qualtrics. That mattered because responses about interventions and SMART goals counted toward its score. I used SQL to flag mismatches and checked the organization IDs before running the reports.</p>
+              <div class="scorecard" data-group="BCBSM · Microsoft Access">
+                <h3 data-edit="Scorecard heading">Measures I tracked in Microsoft Access</h3>
+                <dl>
+                  <div>
+                    <dt data-edit="Screening measure">SNE-E Scores</dt>
+                    <dd data-edit="Screening details">The share of patients screened for social needs.</dd>
+                  </div>
+                  <div>
+                    <dt data-edit="Treatment measure">Medication Assisted Treatment Attribution</dt>
+                    <dd data-edit="Treatment details">Which patients enrolled in treatment counted toward each organization’s results.</dd>
+                  </div>
+                  <div>
+                    <dt data-edit="Intervention measure">NDoH Interventions</dt>
+                    <dd data-edit="Intervention details">Whether organizations reported offering help with non-medical needs such as food or transportation.</dd>
+                  </div>
+                  <div>
+                    <dt data-edit="Patient experience measure">Mi-CCSI Patient Experience measures</dt>
+                    <dd data-edit="Patient experience details">Participation in training on patient communication and care coordination.</dd>
+                  </div>
+                </dl>
+              </div>
+              <p data-edit="BCBSM documentation">I documented the queries and macros so the team could run the reports after my internship. I also worked with the physician organizations on communications about value-based reimbursement, health information exchange, and clinical quality.</p>
+              <p data-edit="BCBSM white paper">I co-authored a white paper on urgent care and emergency department visits that primary care might have addressed. We looked at how those visits factored into BCBSM’s 2026 Patient-Centered Medical Home and Advanced Primary Care designations.</p>
               <div class="gallery" data-photos="Blue Cross Blue Shield of Michigan"><figure><button type="button" class="photo"><img src="bcbsm-interns.jpg" width="1280" height="856" alt="Blue Cross Blue Shield of Michigan interns gathered with CEO Tricia Keith in the atrium" loading="lazy"></button><figcaption>My BCBSM intern cohort with CEO Tricia Keith, summer 2026</figcaption></figure>
                 <figure><button type="button" class="photo"><img src="bcbsm-gleaners.jpg" width="800" height="1200" alt="Danny and three fellow BCBSM volunteers in blue shirts at Gleaners food bank" loading="lazy"></button><figcaption>Volunteering at Gleaners with fellow interns</figcaption></figure>
               </div>
@@ -134,7 +161,8 @@
               <span class="toggle" aria-hidden="true"></span>
             </summary>
             <div class="description">
-              <p data-edit="Lab work">I helped put together local resource guides for people returning home from incarceration in Washtenaw and Jackson counties. I organized 366 listings and checked details like eligibility, hours, and transportation options.</p>
+              <p data-edit="Lab work">I helped create reentry guides for people returning home from incarceration in Washtenaw and Jackson counties. I organized 366 resources in Google Sheets, coding them into 22 categories including housing, employment, mental health care, and substance use recovery.</p>
+              <p data-edit="Lab details">For 38 transportation and support group listings, I checked who could use each service, where to go, when it was open, and whom to call.</p>
               <div class="gallery" data-photos="Health Justice Informatics Lab"></div>
             </div>
           </details>
@@ -146,8 +174,8 @@
               <span class="toggle" aria-hidden="true"></span>
             </summary>
             <div class="description">
-              <p data-edit="Health-West work">I registered patients in the emergency department and answered questions about bills and rejected claims. I checked Epic against insurance records, corrected coverage errors, and explained the changes to patients.</p>
-              <p data-edit="Health-West details">Our seven-person patient access team served more than 160 patients a day.</p>
+              <p data-edit="Health-West work">I registered patients in the emergency department of a Level II trauma center. Our seven-person patient access team served more than 160 patients a day.</p>
+              <p data-edit="Health-West details">When a claim came back rejected, I compared the patient’s Epic record with the insurer’s information, corrected coverage errors, and walked the patient through the bill. I worked across more than 20 payer portals and helped our team raise its reimbursement rate from 86.2% to 88.2%.</p>
               <div class="gallery" data-photos="University of Michigan Health-West"></div>
             </div>
           </details>
@@ -159,22 +187,31 @@
               <span class="toggle" aria-hidden="true"></span>
             </summary>
             <div class="description">
-              <p data-edit="ATI work">I showed patients how to do the exercises their physical therapists prescribed and recorded how they responded. Our therapists saw 80 to 100 patients a week, from children to adults in their 90s.</p>
+              <p data-edit="ATI work">I helped physical therapists and their assistants care for 80 to 100 patients a week, from children to adults in their 90s. I prepared equipment, demonstrated prescribed exercises, and helped patients move between activities.</p>
+              <p data-edit="ATI records">I recorded exercises and treatment responses in electronic medical record flowsheets and processed records requests from authorized facilities.</p>
               <div class="gallery" data-photos="ATI Physical Therapy"></div>
             </div>
           </details>
         </div>
-        <div class="skills">
-          <h3>Skills &amp; tools</h3>
-          <div>
-            <p data-edit="Healthcare skills">Epic, HL7 v2, FHIR, health information exchange, workflow analysis</p>
-            <p data-edit="Technical tools">SQL, Python, R, Tableau, Excel Power Query, VBA, Microsoft Access</p>
+        <div class="skills" data-group="Skills and credentials">
+          <h3 data-edit="Skills heading">Skills &amp; tools</h3>
+          <dl>
+            <div><dt data-edit="Clinical heading">Clinical workflows</dt><dd data-edit="Clinical skills">Epic EHR, patient access, insurance verification, revenue cycle, value-based care</dd></div>
+            <div><dt data-edit="Exchange heading">Interoperability</dt><dd data-edit="Healthcare skills">HL7 v2, FHIR, health information exchange, EHR workflows</dd></div>
+            <div><dt data-edit="Analytics heading">Data &amp; reporting</dt><dd data-edit="Technical tools">SQL, Python, R, Tableau, Microsoft Access, VBA, Excel (Power Query, PivotTables, macros), Databricks, Git, shell scripting</dd></div>
+            <div><dt data-edit="Delivery heading">Project work</dt><dd data-edit="Project skills">Requirements gathering, workflow analysis, technical documentation, process improvement, cross-cultural communication</dd></div>
+          </dl>
+          <h3 data-edit="Credentials heading">Credentials</h3>
+          <div class="credentials">
+            <p data-edit="Databricks fundamentals">Databricks Fundamentals Accreditation</p>
+            <p data-edit="Databricks engineering">Get Started With Databricks for Data Engineering</p>
+            <p class="study-note" data-edit="Credentials date">Databricks · Aug 2026</p>
           </div>
         </div>
 
         <!-- Campus projects have their own photos, captions and editable descriptions. -->
         <div id="um" class="campus" data-group="U-M experience" role="region" aria-labelledby="um-title">
-          <h2 id="um-title" data-edit="Section title">U-M experience</h2>
+          <h2 id="um-title" data-edit="Section title">U-M projects</h2>
           <div class="projects">
             <article>
               <div class="gallery" data-photos="U-M · PJTL HealthTech">
@@ -187,8 +224,9 @@
                 <h3 data-edit="PJTL project">Ride YourWay</h3>
                 <span class="org-logo" aria-hidden="true"><img src="https://cdn.prod.website-files.com/656507d8e7e4f27ff65c3169/656a24c8b14bc510a96490cf_RideYourWay_Photos_Webclip.svg" alt="" loading="lazy" referrerpolicy="no-referrer"><span hidden></span></span>
               </div>
-              <p data-edit="PJTL work">I worked with Ride YourWay, a non-emergency medical transportation company, through U-M’s Perot Jain TechLab. I used Excel Power Query to compare household vehicle access with the locations of 853 health care sites across Michigan’s 83 counties.</p>
-              <p data-edit="PJTL finding">In nine counties, a high share of households had no car and residents had five or fewer local sites to choose from.</p>
+              <p data-edit="PJTL work">Through U-M’s Perot Jain TechLab, I worked with Ride YourWay, a non-emergency medical transportation company. We wanted to know where getting to an appointment might be hardest without a car.</p>
+              <p data-edit="PJTL method">I used Excel Power Query and county FIPS codes to combine Census vehicle access estimates, Medicaid enrollment, and the locations of 853 hospitals, dialysis facilities, and health centers across Michigan’s 83 counties.</p>
+              <p data-edit="PJTL finding">Nine counties stood out. A high share of households had no vehicle, and residents had five or fewer local healthcare sites to choose from.</p>
             </article>
             <article>
               <div class="gallery" data-photos="U-M · IACC Case Competition">
@@ -197,8 +235,31 @@
                   <figcaption>My IACC team at Michigan Ross, fall 2025</figcaption>
                 </figure>
               </div>
-              <div class="project-title"><h3 data-edit="IACC project">IACC Case Competition</h3></div>
-              <p data-edit="IACC work">My teammates and I read patients’ accounts of trying to get a Long COVID diagnosis and insurance coverage. We proposed a care model that would connect local doctors with specialists and help patients navigate coverage decisions.</p>
+              <div class="project-title"><h3 data-edit="IACC project">Long COVID care model</h3></div>
+              <p data-edit="IACC work">For the Michigan Ross IACC Case Competition, my three teammates and I studied patients’ accounts of trying to get a diagnosis and insurance coverage for Long COVID, ME/CFS, and POTS.</p>
+              <p data-edit="IACC proposal">We proposed connecting local clinicians with specialist teams and outlined how insurers could help patients navigate care and get more consistent coverage decisions.</p>
+            </article>
+          </div>
+          <div class="project-studies">
+            <article id="mihin">
+              <div>
+                <h3 data-edit="MiHIN project">MiHIN interoperability analysis</h3>
+                <p class="study-note" data-edit="MiHIN date">Nov 2026</p>
+              </div>
+              <div>
+                <p data-edit="MiHIN workflows">How does a care manager find out when a patient leaves the hospital? I traced admission, discharge, and transfer notifications through the Michigan Health Information Network’s MIGateway. I also followed HL7 messages between electronic health records and Michigan’s immunization registry.</p>
+                <p data-edit="MiHIN findings">I examined a six-hospital comparison to see how differences in coding, missing fields, and reporting criteria could change which visits count in public health reports.</p>
+              </div>
+            </article>
+            <article id="gut-health">
+              <div>
+                <h3 data-edit="Chatbot project">Gut health chatbot</h3>
+                <p class="study-note" data-edit="Chatbot date">Aug – Dec 2025</p>
+              </div>
+              <div>
+                <p data-edit="Chatbot team">Our five-person U-M team built a prototype for people with irritable bowel syndrome who had questions about diet and symptoms. I coordinated with Microsoft Health and tracked the team’s milestones.</p>
+                <p data-edit="Chatbot design">I helped design the retrieval-augmented generation workflow. RAGFlow retrieved relevant research, and Ollama used those passages to draft answers in plain language.</p>
+              </div>
             </article>
           </div>
         </div>
